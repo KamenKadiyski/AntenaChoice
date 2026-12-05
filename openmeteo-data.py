@@ -13,7 +13,7 @@ openmeteo = openmeteo_requests.Client(session=retry_session)
 # Make sure all required weather variables are installed here
 # The order of variables in hourly or daily is important to assign them correctly below
 
-url = "https://archive-api.open meteo.com/v1/archive"
+url = "https://archive-api.open-meteo.com/v1/archive"
 lte_logs_data = pd.read_csv("data/lte_logs.csv")
 start_day = lte_logs_data["timestamp"].min()[:10]
 end_day = lte_logs_data["timestamp"].max()[:10]
@@ -53,7 +53,7 @@ hourly_data = {
         start = pd.to_datetime(hourly.Time(), unit = "s", utc = True),
         end = pd.to_datetime(hourly.TimeEnd(), unit = "s", utc = True),
         freq = pd.Timedelta(seconds = hourly.Interval()),
-        inclusive = "left").tz_localize(response.Timezone().decode())
+        inclusive = "left").tz_convert(response.Timezone().decode())
 }
 
 hourly_data["temperature_2m"] = hourly_temperature_2m

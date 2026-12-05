@@ -1,0 +1,466 @@
+timestamp,primary_band,ca_band,rsrp,rsrq,sinr,rssi,cqi,download_mbps_approx
+2026-11-29 22:15:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-95,22,-65,,85
+2026-11-29 22:30:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-125,18,-62,,85
+2026-11-29 22:45:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-95,19,-64,,106
+2026-11-29 23:00:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-85,17,-66,,85
+2026-11-29 23:15:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-100,21,-65,,85
+2026-11-29 23:30:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-90,22,-65,,85
+2026-11-29 23:45:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-115,17,-63,,85
+2026-11-30 00:00:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-125,17,-62,,106
+2026-11-30 00:15:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-108,-85,9,-84,,106
+2026-11-30 00:30:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-108,-105,2,-82,,106
+2026-11-30 00:45:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-108,-110,0,-82,,106
+2026-11-30 01:00:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-108,-85,8,-84,,106
+2026-11-30 01:15:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-75,24,-67,,106
+2026-11-30 01:30:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-65,21,-68,,106
+2026-11-30 01:45:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-108,-75,8,-84,,106
+2026-11-30 02:00:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-70,26,-67,,106
+2026-11-30 02:15:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-65,23,-68,,106
+2026-11-30 02:30:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-60,27,-68,,85
+2026-11-30 02:45:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-108,-70,7,-85,,106
+2026-11-30 03:00:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-108,-90,12,-84,,106
+2026-11-30 03:15:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-108,-70,11,-84,,106
+2026-11-30 03:30:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-60,26,-69,,106
+2026-11-30 03:45:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-108,-70,6,-84,,106
+2026-11-30 04:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-108,-70,11,-85,,85
+2026-11-30 04:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-108,-90,4,-84,,106
+2026-11-30 04:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-108,-85,11,-83,,106
+2026-11-30 05:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-75,24,-67,,106
+2026-11-30 05:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-80,27,-67,,106
+2026-11-30 05:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-75,24,-67,,85
+2026-11-30 05:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-120,24,-62,,106
+2026-11-30 06:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-80,27,-67,,106
+2026-11-30 06:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-75,25,-67,,85
+2026-11-30 06:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-75,26,-67,,106
+2026-11-30 06:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-75,25,-67,,106
+2026-11-30 07:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-89,-90,17,-65,,106
+2026-11-30 07:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-89,-85,19,-67,,106
+2026-11-30 07:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-80,23,-66,,106
+2026-11-30 07:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-85,19,-66,,85
+2026-11-30 08:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-95,20,-65,,106
+2026-11-30 08:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-108,-115,0,-82,,106
+2026-11-30 08:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-108,-70,4,-83,,85
+2026-11-30 08:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-108,-105,2,-82,,106
+2026-11-30 09:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-125,17,-62,,106
+2026-11-30 09:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-108,-75,6,-82,,106
+2026-11-30 09:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-75,21,-67,,106
+2026-11-30 09:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-90,24,-65,,106
+2026-11-30 10:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-89,-90,21,-66,,106
+2026-11-30 10:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-90,20,-65,,61
+2026-11-30 10:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-95,19,-65,,106
+2026-11-30 10:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-75,17,-67,,85
+2026-11-30 11:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-125,21,-62,,106
+2026-11-30 11:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-80,22,-67,,85
+2026-11-30 11:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-85,22,-66,,106
+2026-11-30 11:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-80,22,-67,,106
+2026-11-30 12:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-90,21,-66,,85
+2026-11-30 12:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-80,22,-67,,106
+2026-11-30 12:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-80,18,-66,,71
+2026-11-30 12:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-80,23,-67,,106
+2026-11-30 13:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-115,22,-64,,85
+2026-11-30 13:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-85,17,-67,,71
+2026-11-30 13:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-75,18,-67,,106
+2026-11-30 13:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-85,22,-66,,106
+2026-11-30 14:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-85,22,-67,,106
+2026-11-30 14:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-95,19,-66,,106
+2026-11-30 14:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-85,21,-67,,71
+2026-11-30 14:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-85,16,-66,,85
+2026-11-30 15:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-85,22,-65,,106
+2026-11-30 15:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-80,16,-67,,85
+2026-11-30 15:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-125,19,-62,,85
+2026-11-30 15:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-95,20,-64,,106
+2026-11-30 16:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-90,17,-66,,106
+2026-11-30 16:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-90,19,-66,,106
+2026-11-30 16:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-80,22,-67,,106
+2026-11-30 16:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-110,17,-64,,85
+2026-11-30 17:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-80,17,-67,,85
+2026-11-30 17:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-115,19,-63,,85
+2026-11-30 17:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-90,19,-66,,47
+2026-11-30 17:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-100,21,-65,,85
+2026-11-30 18:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-95,17,-65,,85
+2026-11-30 18:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-90,21,-65,,85
+2026-11-30 18:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-100,17,-65,,85
+2026-11-30 18:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-95,17,-65,,85
+2026-11-30 19:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-85,15,-66,,71
+2026-11-30 19:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-90,18,-65,,106
+2026-11-30 19:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-100,16,-66,,106
+2026-11-30 19:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-115,18,-63,,106
+2026-11-30 20:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-110,19,-64,,85
+2026-11-30 20:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,17,-64,,106
+2026-11-30 20:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,18,-66,,106
+2026-11-30 20:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-95,18,-65,,106
+2026-11-30 21:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,17,-66,,106
+2026-11-30 21:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-105,18,-64,,106
+2026-11-30 21:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-120,17,-62,,106
+2026-11-30 21:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,18,-65,,85
+2026-11-30 22:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,18,-67,,85
+2026-11-30 22:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-110,22,-64,,106
+2026-11-30 22:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,20,-65,,106
+2026-11-30 22:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,17,-66,,106
+2026-11-30 23:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-100,21,-64,,106
+2026-11-30 23:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-105,20,-64,,85
+2026-11-30 23:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-100,15,-64,,85
+2026-11-30 23:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-100,23,-64,,106
+2026-12-01 00:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,22,-66,,106
+2026-12-01 00:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,20,-66,,106
+2026-12-01 00:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-120,20,-62,,85
+2026-12-01 00:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-75,24,-67,,106
+2026-12-01 01:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,26,-67,,106
+2026-12-01 01:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,25,-66,,106
+2026-12-01 01:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,23,-67,,106
+2026-12-01 01:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-105,24,-64,,106
+2026-12-01 02:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-106,-90,12,-82,,106
+2026-12-01 02:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-85,19,-66,,85
+2026-12-01 02:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-106,-120,12,-79,,85
+2026-12-01 02:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-90,25,-66,,85
+2026-12-01 03:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 406",-106,-110,12,-80,,85
+2026-12-01 03:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 406",-106,-90,11,-82,,106
+2026-12-01 03:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-106,-125,12,-82,,85
+2026-12-01 03:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-106,-125,11,-79,,106
+2026-12-01 04:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-106,-80,13,-83,,106
+2026-12-01 04:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-106,-75,15,-84,,106
+2026-12-01 04:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-106,-90,15,-82,,106
+2026-12-01 05:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-100,26,-64,,85
+2026-12-01 05:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-106,-70,15,-84,,85
+2026-12-01 05:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-106,-70,15,-84,,85
+2026-12-01 05:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-106,-85,11,-83,,106
+2026-12-01 06:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 405",-90,-80,23,-66,,106
+2026-12-01 06:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-70,21,-67,,106
+2026-12-01 06:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-80,26,-67,,106
+2026-12-01 06:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-70,19,-67,,106
+2026-12-01 07:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-75,22,-67,,106
+2026-12-01 07:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,22,-67,,106
+2026-12-01 07:30:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-65,23,-68,,106
+2026-12-01 07:45:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-70,23,-67,,85
+2026-12-01 08:00:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-106,-125,7,-78,,106
+2026-12-01 08:15:25,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-106,-95,5,-81,,106
+2026-12-01 08:44:22,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-89,-80,21,-66,,85
+2026-12-01 08:59:22,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-106,-120,8,-79,,106
+2026-12-01 09:14:22,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-106,-90,7,-82,,85
+2026-12-01 09:29:22,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,19,-66,,106
+2026-12-01 09:44:22,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-106,-90,8,-82,,106
+2026-12-01 09:59:22,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,22,-67,,106
+2026-12-01 10:14:22,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,21,-66,,106
+2026-12-01 10:29:22,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-90,19,-67,,106
+2026-12-01 10:44:22,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,19,-67,,85
+2026-12-01 10:59:22,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-120,21,-63,,85
+2026-12-01 11:14:22,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-75,21,-68,,71
+2026-12-01 11:29:22,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-110,21,-65,,85
+2026-12-01 11:44:22,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-130,21,-62,,85
+2026-12-01 11:59:22,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-100,17,-66,,85
+2026-12-01 12:14:22,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-80,17,-68,,106
+2026-12-01 12:29:22,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-85,21,-67,,106
+2026-12-01 12:44:22,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-90,21,-67,,85
+2026-12-01 12:59:22,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-90,19,-67,,85
+2026-12-01 13:14:22,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-110,22,-65,,106
+2026-12-01 13:55:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-85,19,-67,,85
+2026-12-01 14:10:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-80,17,-68,,106
+2026-12-01 14:25:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-70,23,-69,,85
+2026-12-01 14:40:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-91,-110,13,-64,,10
+2026-12-01 14:55:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-91,-75,13,-68,,10
+2026-12-01 15:10:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-91,-120,15,-64,,10
+2026-12-01 15:25:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-91,-95,15,-66,,10
+2026-12-01 15:40:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-91,-125,16,-63,,10
+2026-12-01 15:55:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-91,-75,20,-68,,10
+2026-12-01 16:10:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-91,-90,15,-66,,10
+2026-12-01 16:25:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-70,13,-68,,10
+2026-12-01 16:40:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-110,15,-64,,10
+2026-12-01 16:55:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-70,20,-68,,10
+2026-12-01 17:10:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-75,18,-67,,10
+2026-12-01 17:25:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-130,14,-61,,10
+2026-12-01 17:40:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-70,19,-68,,10
+2026-12-01 17:55:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-100,13,-65,,10
+2026-12-01 18:10:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-120,15,-63,,10
+2026-12-01 18:25:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-70,19,-67,,10
+2026-12-01 18:40:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-80,17,-67,,10
+2026-12-01 18:55:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-110,14,-63,,10
+2026-12-01 19:10:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-85,17,-66,,10
+2026-12-01 19:25:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-75,18,-67,,10
+2026-12-01 19:40:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-125,14,-62,,10
+2026-12-01 19:55:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-100,17,-65,,10
+2026-12-01 20:10:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-75,17,-67,,10
+2026-12-01 20:25:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-105,16,-64,,10
+2026-12-01 20:40:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-125,14,-62,,10
+2026-12-01 20:55:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-120,14,-62,,10
+2026-12-01 21:10:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-75,20,-67,,10
+2026-12-01 21:25:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-100,14,-64,,10
+2026-12-01 21:40:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-89,-75,17,-67,,10
+2026-12-01 21:55:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-85,20,-66,,10
+2026-12-01 22:10:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-70,16,-67,,10
+2026-12-01 22:25:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-89,-125,14,-62,,10
+2026-12-01 22:40:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-89,-115,15,-63,,10
+2026-12-01 22:55:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-89,-120,14,-62,,10
+2026-12-01 23:10:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-89,-70,20,-67,,10
+2026-12-01 23:25:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-89,-70,16,-67,,10
+2026-12-01 23:40:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-89,-100,13,-64,,10
+2026-12-01 23:55:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-89,-80,20,-66,,10
+2026-12-02 00:10:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-89,-65,25,-67,,10
+2026-12-02 00:25:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-89,-65,25,-68,,10
+2026-12-02 00:40:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-106,-70,14,-83,,10
+2026-12-02 00:55:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-70,25,-67,,10
+2026-12-02 01:10:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-89,-65,25,-68,,10
+2026-12-02 01:25:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-106,-65,12,-84,,10
+2026-12-02 01:40:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-106,-75,8,-83,,10
+2026-12-02 01:55:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-89,-65,22,-68,,10
+2026-12-02 02:10:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-65,25,-68,,10
+2026-12-02 02:25:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-89,-60,26,-68,,10
+2026-12-02 02:40:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-105,-65,13,-84,,10
+2026-12-02 02:55:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-106,-70,8,-83,,10
+2026-12-02 03:10:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-106,-75,9,-83,,10
+2026-12-02 03:25:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-106,-65,11,-84,,10
+2026-12-02 03:40:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-106,-70,12,-84,,10
+2026-12-02 03:55:06,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-106,-65,13,-84,,10
+2026-12-02 04:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-106,-75,13,-83,,106
+2026-12-02 04:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-106,-75,12,-84,,106
+2026-12-02 04:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-106,-85,12,-83,,106
+2026-12-02 05:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-106,-85,10,-82,,106
+2026-12-02 05:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-89,-80,27,-66,,106
+2026-12-02 05:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-91,-75,23,-68,,106
+2026-12-02 05:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-106,-100,8,-81,,71
+2026-12-02 06:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-89,-80,23,-66,,85
+2026-12-02 06:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-105,25,-64,,106
+2026-12-02 06:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-89,-70,25,-67,,85
+2026-12-02 06:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-85,23,-66,,106
+2026-12-02 07:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-89,-75,21,-66,,106
+2026-12-02 07:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-89,-85,20,-66,,85
+2026-12-02 07:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-89,-100,17,-64,,106
+2026-12-02 07:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-106,-115,3,-79,,106
+2026-12-02 08:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-80,22,-66,,85
+2026-12-02 08:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-75,21,-67,,106
+2026-12-02 08:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-89,-80,17,-66,,85
+2026-12-02 08:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-75,20,-67,,85
+2026-12-02 09:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-106,-130,6,-77,,106
+2026-12-02 09:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-106,-95,7,-81,,106
+2026-12-02 09:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-107,-90,8,-82,,106
+2026-12-02 09:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-106,-95,7,-82,,106
+2026-12-02 10:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-75,19,-68,,106
+2026-12-02 10:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,21,-66,,85
+2026-12-02 10:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-95,19,-66,,106
+2026-12-02 10:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-100,21,-66,,85
+2026-12-02 11:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-100,21,-65,,106
+2026-12-02 11:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-105,20,-65,,106
+2026-12-02 11:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,21,-65,,85
+2026-12-02 11:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-95,21,-66,,106
+2026-12-02 12:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-85,22,-67,,85
+2026-12-02 12:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-85,21,-67,,106
+2026-12-02 12:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-80,21,-67,,85
+2026-12-02 12:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-91,-85,22,-67,,106
+2026-12-02 13:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-110,20,-64,,106
+2026-12-02 13:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-85,22,-67,,106
+2026-12-02 13:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-80,21,-67,,106
+2026-12-02 13:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-90,22,-66,,106
+2026-12-02 14:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-90,22,-66,,106
+2026-12-02 14:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-105,21,-65,,71
+2026-12-02 14:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-80,19,-67,,106
+2026-12-02 14:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,18,-67,,106
+2026-12-02 15:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,19,-66,,71
+2026-12-02 15:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,21,-66,,85
+2026-12-02 15:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,21,-66,,106
+2026-12-02 15:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,18,-67,,106
+2026-12-02 16:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-105,21,-64,,106
+2026-12-02 16:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-110,18,-64,,106
+2026-12-02 16:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,18,-66,,106
+2026-12-02 16:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,18,-67,,85
+2026-12-02 17:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,18,-66,,85
+2026-12-02 17:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,18,-66,,106
+2026-12-02 17:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-95,22,-65,,106
+2026-12-02 17:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-120,19,-62,,106
+2026-12-02 18:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-100,17,-64,,106
+2026-12-02 18:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-110,21,-63,,106
+2026-12-02 18:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-110,18,-64,,106
+2026-12-02 18:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-120,21,-62,,106
+2026-12-02 19:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,20,-66,,106
+2026-12-02 19:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-100,17,-65,,85
+2026-12-02 19:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,17,-66,,106
+2026-12-02 19:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-115,17,-64,,85
+2026-12-02 20:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-125,20,-62,,106
+2026-12-02 20:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,17,-65,,85
+2026-12-02 20:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,17,-66,,85
+2026-12-02 20:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,18,-66,,106
+2026-12-02 21:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,21,-67,,85
+2026-12-02 21:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-89,-90,19,-65,,106
+2026-12-02 21:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,15,-66,,106
+2026-12-02 21:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,20,-66,,106
+2026-12-02 22:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,20,-66,,85
+2026-12-02 22:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-110,21,-62,,106
+2026-12-02 22:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-100,20,-64,,85
+2026-12-02 22:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-125,18,-62,,106
+2026-12-02 23:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-105,21,-64,,106
+2026-12-02 23:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,21,-65,,106
+2026-12-02 23:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,19,-66,,106
+2026-12-02 23:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,18,-67,,106
+2026-12-03 00:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,20,-66,,106
+2026-12-03 00:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-107,-90,9,-83,,106
+2026-12-03 00:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-90,-85,25,-66,,85
+2026-12-03 00:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-80,25,-67,,85
+2026-12-03 01:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-107,-90,9,-83,,106
+2026-12-03 01:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-107,-80,12,-84,,106
+2026-12-03 01:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-107,-90,4,-83,,106
+2026-12-03 01:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-75,22,-68,,106
+2026-12-03 02:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-75,23,-67,,106
+2026-12-03 02:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-89,-85,28,-66,,106
+2026-12-03 02:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-91,-80,30,-68,,106
+2026-12-03 02:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-107,-75,15,-85,,106
+2026-12-03 03:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-75,25,-67,,106
+2026-12-03 03:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-108,-95,13,-84,,106
+2026-12-03 03:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-108,-70,11,-84,,106
+2026-12-03 03:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-75,25,-68,,85
+2026-12-03 04:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-100,25,-65,,85
+2026-12-03 04:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-108,-75,11,-85,,106
+2026-12-03 04:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-108,-130,8,-80,,106
+2026-12-03 05:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-108,-125,6,-80,,106
+2026-12-03 05:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 406",-108,-95,7,-83,,106
+2026-12-03 05:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 406",-108,-90,13,-84,,106
+2026-12-03 05:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 406",-108,-90,11,-83,,106
+2026-12-03 06:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 406",-89,-75,17,-66,,106
+2026-12-03 06:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 406",-107,-95,10,-83,,85
+2026-12-03 06:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 406",-89,-75,19,-67,,106
+2026-12-03 06:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-89,-120,24,-61,,106
+2026-12-03 07:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-89,-95,21,-65,,106
+2026-12-03 07:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-107,-105,4,-82,,106
+2026-12-03 07:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-108,-75,5,-82,,106
+2026-12-03 07:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-89,-110,18,-63,,85
+2026-12-03 08:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-89,-80,21,-66,,106
+2026-12-03 08:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-108,-140,1,-79,,106
+2026-12-03 08:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-89,-75,20,-67,,106
+2026-12-03 08:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-107,-110,5,-81,,106
+2026-12-03 09:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-100,17,-65,,106
+2026-12-03 09:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-107,-75,0,-78,,106
+2026-12-03 09:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,18,-66,,106
+2026-12-03 09:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,21,-67,,85
+2026-12-03 10:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,17,-67,,106
+2026-12-03 10:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-85,20,-67,,106
+2026-12-03 10:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,21,-67,,106
+2026-12-03 10:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,18,-67,,106
+2026-12-03 11:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-120,19,-64,,106
+2026-12-03 11:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-80,21,-68,,106
+2026-12-03 11:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-100,19,-66,,106
+2026-12-03 11:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-80,22,-67,,106
+2026-12-03 12:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-80,18,-67,,85
+2026-12-03 12:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-100,18,-66,,106
+2026-12-03 12:30:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-91,-95,18,-67,,106
+2026-12-03 12:45:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-91,-80,17,-68,,106
+2026-12-03 13:00:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-91,-75,21,-68,,106
+2026-12-03 13:15:24,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-91,-95,17,-68,,106
+2026-12-03 13:39:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-92,-115,20,-65,,85
+2026-12-03 13:54:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-91,-80,17,-68,,106
+2026-12-03 14:09:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-91,-95,21,-67,,85
+2026-12-03 14:24:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-91,-80,21,-68,,106
+2026-12-03 14:39:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-85,21,-68,,85
+2026-12-03 14:54:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-92,-95,18,-67,,106
+2026-12-03 15:09:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-92,-90,19,-67,,106
+2026-12-03 15:24:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-92,-130,21,-64,,106
+2026-12-03 15:39:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-110,21,-65,,71
+2026-12-03 15:54:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-100,22,-67,,85
+2026-12-03 16:09:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-75,20,-69,,85
+2026-12-03 16:24:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-75,18,-68,,106
+2026-12-03 16:39:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-90,16,-67,,106
+2026-12-03 16:54:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-80,20,-68,,106
+2026-12-03 17:09:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-85,16,-67,,106
+2026-12-03 17:24:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,18,-66,,106
+2026-12-03 17:39:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-125,20,-63,,106
+2026-12-03 17:54:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,19,-67,,106
+2026-12-03 18:09:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,21,-67,,106
+2026-12-03 18:24:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-95,20,-65,,85
+2026-12-03 18:39:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,17,-66,,106
+2026-12-03 18:54:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-110,21,-64,,106
+2026-12-03 19:09:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-100,20,-64,,85
+2026-12-03 19:24:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-120,20,-64,,106
+2026-12-03 19:39:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-105,17,-64,,106
+2026-12-03 19:54:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,20,-67,,85
+2026-12-03 20:09:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,20,-66,,106
+2026-12-03 20:24:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-75,17,-67,,71
+2026-12-03 20:39:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,19,-66,,106
+2026-12-03 20:54:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,16,-67,,71
+2026-12-03 21:09:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-120,20,-63,,85
+2026-12-03 21:24:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-95,20,-66,,71
+2026-12-03 21:39:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-110,20,-64,,85
+2026-12-03 21:54:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,20,-67,,106
+2026-12-03 22:09:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,18,-66,,85
+2026-12-03 22:24:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-105,20,-64,,85
+2026-12-03 22:39:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,22,-67,,106
+2026-12-03 22:54:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-90,21,-66,,106
+2026-12-03 23:09:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-85,23,-66,,106
+2026-12-03 23:24:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,22,-67,,106
+2026-12-03 23:39:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-80,19,-67,,106
+2026-12-03 23:54:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-90,-75,22,-67,,85
+2026-12-04 00:09:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-90,24,-66,,106
+2026-12-04 00:24:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-80,24,-67,,106
+2026-12-04 00:39:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-108,-90,9,-83,,71
+2026-12-04 00:54:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-107,-95,8,-82,,106
+2026-12-04 01:09:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-90,-85,23,-66,,106
+2026-12-04 01:24:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-90,25,-66,,106
+2026-12-04 01:39:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-85,24,-66,,106
+2026-12-04 01:54:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-85,24,-66,,106
+2026-12-04 02:09:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-108,-85,8,-84,,106
+2026-12-04 02:24:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-107,-90,10,-83,,85
+2026-12-04 02:39:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-107,-90,8,-83,,106
+2026-12-04 02:54:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-107,-85,10,-84,,106
+2026-12-04 03:09:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-75,24,-67,,106
+2026-12-04 03:24:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-70,24,-68,,106
+2026-12-04 03:39:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-107,-85,9,-84,,106
+2026-12-04 03:54:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-108,-85,10,-84,,106
+2026-12-04 04:15:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-107,-85,11,-84,,85
+2026-12-04 04:30:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-90,-75,26,-68,,106
+2026-12-04 04:45:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","",-92,-75,27,-69,,106
+2026-12-04 05:00:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 406",-107,-85,8,-83,,106
+2026-12-04 05:15:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-107,-85,11,-84,,106
+2026-12-04 05:30:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-108,-85,11,-84,,106
+2026-12-04 05:45:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B8@5MHz earfcn: 3636 phy-cellid: 407",-107,-85,10,-84,,106
+2026-12-04 06:00:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-108,-85,9,-84,,106
+2026-12-04 06:15:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-107,-95,10,-82,,106
+2026-12-04 06:30:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-107,-115,3,-81,,106
+2026-12-04 06:45:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-107,-105,9,-81,,106
+2026-12-04 07:00:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-75,21,-68,,106
+2026-12-04 07:15:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-107,-130,6,-79,,106
+2026-12-04 07:30:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-95,21,-66,,106
+2026-12-04 07:45:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-107,-90,7,-83,,106
+2026-12-04 08:00:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-95,21,-66,,106
+2026-12-04 08:15:26,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-107,-95,7,-82,,85
+2026-12-04 08:48:50,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-107,-90,8,-83,,85
+2026-12-04 09:03:50,"B3@20MHz earfcn: 1801 phy-cellid: 407","B28@10MHz earfcn: 9360 phy-cellid: 407",-92,-95,20,-67,,106
+2026-12-04 09:18:50,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-85,20,-68,,106
+2026-12-04 09:39:59,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-80,19,-69,,85
+2026-12-04 09:54:59,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-90,20,-68,,106
+2026-12-04 10:09:59,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-93,-80,18,-69,,106
+2026-12-04 10:24:59,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-93,-95,21,-68,,106
+2026-12-04 10:39:59,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-93,-100,19,-68,,106
+2026-12-04 10:54:59,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-80,19,-69,,106
+2026-12-04 11:09:59,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-90,19,-68,,85
+2026-12-04 11:24:59,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-80,18,-69,,85
+2026-12-04 11:39:59,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-93,-75,21,-70,,106
+2026-12-04 11:54:59,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-85,16,-69,,85
+2026-12-04 12:22:43,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-93,-120,18,-65,,85
+2026-12-04 12:37:43,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-85,18,-68,,106
+2026-12-04 12:52:43,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-93,-100,17,-67,,85
+2026-12-04 13:07:43,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-115,21,-66,,106
+2026-12-04 13:22:43,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-100,20,-67,,106
+2026-12-04 13:37:43,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-93,-105,21,-67,,106
+2026-12-04 13:52:43,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-93,-85,16,-69,,106
+2026-12-04 14:07:43,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-93,-80,20,-70,,106
+2026-12-04 14:22:43,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-93,-85,22,-69,,85
+2026-12-04 15:02:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-93,-85,20,-69,,71
+2026-12-04 15:17:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-93,-120,21,-65,,85
+2026-12-04 15:32:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-93,-85,17,-68,,85
+2026-12-04 15:47:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-93,-125,17,-65,,71
+2026-12-04 16:02:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-93,-115,17,-66,,85
+2026-12-04 16:17:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-93,-80,17,-69,,71
+2026-12-04 16:32:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-85,21,-69,,85
+2026-12-04 16:47:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-95,20,-68,,85
+2026-12-04 17:02:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-125,20,-64,,106
+2026-12-04 17:17:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-120,17,-65,,85
+2026-12-04 17:32:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-130,17,-64,,85
+2026-12-04 17:47:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-93,-90,20,-68,,106
+2026-12-04 18:02:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-105,16,-68,,85
+2026-12-04 18:17:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-85,16,-68,,106
+2026-12-04 18:32:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-80,19,-68,,106
+2026-12-04 18:47:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-90,21,-67,,106
+2026-12-04 19:02:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-120,17,-65,,106
+2026-12-04 19:17:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-92,-100,21,-66,,106
+2026-12-04 19:32:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-95,19,-67,,85
+2026-12-04 19:47:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-120,19,-64,,106
+2026-12-04 20:02:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-100,21,-66,,106
+2026-12-04 20:17:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-85,21,-67,,85
+2026-12-04 20:32:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-90,20,-67,,106
+2026-12-04 20:47:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-100,17,-66,,106
+2026-12-04 21:02:09,"B3@20MHz earfcn: 1801 phy-cellid: 407","B20@10MHz earfcn: 6300 phy-cellid: 407",-91,-125,17,-64,,85
