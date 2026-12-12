@@ -14,7 +14,7 @@ openmeteo = openmeteo_requests.Client(session=retry_session)
 # The order of variables in hourly or daily is important to assign them correctly below
 
 url = "https://archive-api.open-meteo.com/v1/archive"
-lte_logs_data = pd.read_csv("data/lte_logs.csv")
+lte_logs_data = pd.read_csv("data/source_data/lte_logs.csv")
 start_day = lte_logs_data["timestamp"].min()[:10]
 end_day = lte_logs_data["timestamp"].max()[:10]
 params = {
@@ -67,4 +67,4 @@ hourly_data["cloud_cover"] = hourly_cloud_cover
 
 hourly_dataframe = pd.DataFrame(data = hourly_data)
 print("\nHourly data\n", hourly_dataframe)
-hourly_dataframe.to_csv("data/antena_location_meteo_data.csv", index = False)
+hourly_dataframe.to_csv("data/source_data/antena_location_meteo_data.csv", index = False)

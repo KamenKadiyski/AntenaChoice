@@ -14,9 +14,8 @@ lon_antenna = 24.914704
 lat_tower = 43.346384
 lon_tower = 25.0015116
 
-CACHE_FILE = "data/elevation_profile.csv"
-if not os.path.exists("data"):
-    os.makedirs("data")
+CACHE_FILE = "data/source_data/elevation_profile.csv"
+
 
 
 # The function calculates the shortest distance in kilometers between two GPS points

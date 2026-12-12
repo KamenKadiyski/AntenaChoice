@@ -1,9 +1,14 @@
 import pandas as pd
 import numpy as np
 import re
+import os
+if not os.path.exists("data"):
+    os.makedirs("data")
+if not os.path.exists("data/ready_to_use_data"):
+    os.makedirs("data/ready_to_use_data")
 
 #1.Telemetry data preparation
-lte_dataset = pd.read_csv('data/lte_logs.csv')
+lte_dataset = pd.read_csv('data/source_data/lte_logs.csv')
 lte_dataset['timestamp'] = pd.to_datetime(lte_dataset['timestamp'])
 lte_dataset = lte_dataset.drop_duplicates(subset=['timestamp']).sort_values('timestamp').reset_index(drop=True)
 # Pasrse bands, bandwidths and PCIs
@@ -36,7 +41,7 @@ lte_dataset['time_period'] = pd.cut(
 
 #2.Wheather data
 
-w_dataset = pd.read_csv('data/antena_location_meteo_data.csv')
+w_dataset = pd.read_csv('data/source_data/antena_location_meteo_data.csv')
 w_dataset['timestamp_hour'] = pd.to_datetime(w_dataset['date']).dt.strftime('%Y-%m-%d %H:00:00')
 w_dataset = w_dataset.drop(columns=['date'])
 
@@ -45,7 +50,7 @@ merged_dataset = pd.merge(lte_dataset, w_dataset, on='timestamp_hour', how='left
 
 #3. Cell towers data
 
-towers = pd.read_excel('data/cell_towers_data.xlsx')
+towers = pd.read_excel('data/source_data/cell_towers_data.xlsx')
 towers = towers.dropna(subset=['Tower eNB']).reset_index(drop=True)
 towers['Tower eNB'] = towers['Tower eNB'].astype(int)
 towers['Tower location'] = towers['Tower location'].astype(str).str.strip()
@@ -82,7 +87,7 @@ towers_clean = pd.merge(towers, coordinates, on='Tower eNB', how='left')
 
 
 #4.Elevation and Fresnel profile
-elevation_data = pd.read_csv('data/elevation_profile.csv').sort_values('point').reset_index(drop=True)
+elevation_data = pd.read_csv('data/source_data/elevation_profile.csv').sort_values('point').reset_index(drop=True)
 ANTENNA_MAST_HEIGHT = 6.0
 CONNECTED_TOWER_HEIGHT = 30.0
 
@@ -107,7 +112,7 @@ elevation_data['clearance_m'] = elevation_data['fresnel_lower_m'] - elevation_da
 
 #5.Save all processed data
 
-merged_dataset.to_csv('data/master_lte_dataset.csv', index=False)
-towers_clean.to_csv('data/cell_towers_cleaned.csv', index=False)
-elevation_data.to_csv('data/elevation_fersnel_cleaned.csv', index=False)
+merged_dataset.to_csv('data/ready_to_use_data/master_lte_dataset.csv', index=False)
+towers_clean.to_csv('data/ready_to_use_data/cell_towers_cleaned.csv', index=False)
+elevation_data.to_csv('data/ready_to_use_data/elevation_fersnel_cleaned.csv', index=False)
 print('3 dataset files saved and ready for Jupyter Notebooks')
