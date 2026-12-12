@@ -23,7 +23,7 @@ if not os.path.exists("data"):
 # on the Earth's surface, using Haversine formula
 def haversine_distance(lat_p1, lon_p1, lat_p2, lon_p2):
     #Earth's radius in kilometers
-    R = 6371.0
+    R = 6371.0088
     lat1 = math.radians(lat_p1)
     lon1 = math.radians(lon_p1)
     lat2 = math.radians(lat_p2)
