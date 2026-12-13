@@ -68,8 +68,8 @@ towers['ref_rsrp_dbm'] = towers['RSRP'].apply(extract_num)
 towers['ref_rsrq_db'] = towers['RSRQ'].apply(extract_num)
 towers['ref_snr_db'] = towers['SNR'].apply(extract_num)
 towers['downlink_mhz'] = towers['Downlink MHz'].apply(extract_num)
-towers['azimuth_deg'] = towers['Direction'].astype(str).str.extract(r'\((B\d+)\)').astype(float)
-towers['band_short'] = towers['Band'].astype(str).str.extract(r'\((B\d+)\)')
+towers['azimuth_deg'] = towers['Direction'].astype(str).str.extract(r'\((\d+(?:\.\d+)?)°\)')[0].astype(float)
+towers['band_short'] = towers['Band'].astype(str).str.extract(r'\b(B\d+)\b')[0]
 
 
 tower_coordinates = {
