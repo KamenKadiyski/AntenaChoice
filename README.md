@@ -117,3 +117,50 @@ The goal of this project is to build a predictive model capable of estimating LT
 4. Historical meteorological observations.
 
 The final model aims to identify the factors that most strongly influence LTE performance and to provide practical guidance for antenna positioning and equipment selection in rural areas where fixed broadband access is unavailable.
+
+## Project Structure
+
+```text
+AntenaChoice/
+├── data/
+│   └── source_data/                   # Raw telemetry log chunks exported from MikroTik RouterOS
+├── 1st_to_do_merge_telemetry_parts.py # Step 1: Consolidates and deduplicates raw telemetry CSV parts
+├── 2nd_to_do_openmeteo-data.py        # Step 2: Fetches historical hourly weather data via Open-Meteo API
+├── 3rd_to_do_openmeteo_elevation_data.py # Step 3: Retrieves terrain elevation profiles (Open-Meteo / SRTM)
+├── 4th_to_do_datasets_preparation.py  # Step 4: Cleans, engineers features, and merges RF & weather datasets
+├── geo_utils.py                       # Reusable geospatial & RF geometry functions (Haversine, azimuth, sectors)
+├── eda_and_hypothesis_testing.ipynb   # Notebook 1: Exploratory Data Analysis, correlations & Mann–Whitney U tests
+├── geospatial_cell_comparison.ipynb   # Notebook 2: Terrain profiles, 1st Fresnel zone & sector coverage maps
+├── hardware_upgrade_simulation.ipynb  # Notebook 3: Link budget & upgrade modeling (e.g., LHGG LTE6 vs. LTE7)
+├── winter_fresnel_diffraction_and_stress_test.ipynb # Notebook 4: Capstone synthesis - ITU-R P.526 Fresnel diffraction and winter storm stress tests
+├── conclusion_and_next_steps.ipynb    # Notebook 5: Final project conclusions, practical recommendations and references
+├── requirements.txt                   # Python dependencies
+├── .gitignore                         # Git ignore rules
+└── README.md                          # Project documentation and findings
+```
+
+## Installation & Usage
+
+1. **Clone the repository and set up a virtual environment:**
+   ```bash
+   git clone https://github.com/KamenKadiyski/AntenaChoice
+   cd AntenaChoice
+   python -m venv .venv
+   source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Run the data pipeline (in order):**
+   ```bash
+   1st_to_do_merge_telemetry_parts.py
+   2nd_to_do_openmeteo-data.py
+   3rd_to_do_openmeteo_elevation_data.py
+   4th_to_do_datasets_preparation.py
+   ```
+
+4. **Explore the analysis notebooks:**
+   * Open `eda_and_hypothesis_testing.ipynb`, `geospatial_cell_comparison.ipynb`, `hardware_upgrade_simulation.ipynb` , `winter_fresnel_diffraction_and_stress_test.ipynb`, and `conclusion_and_next_steps.ipynb` in Jupyter or VS Code to inspect the visualizations, statistical tests, and simulations.
